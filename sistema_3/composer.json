@@ -1,0 +1,12 @@
+{
+    "name": "uptaeb/sistema-3-url",
+    "description": "Laboratorio aula - vulnerabilidades en URL (open redirect + SQLi GET + path traversal)",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
